@@ -1,33 +1,26 @@
 === Directory and System Info ===
-Time : 2026-12-03 15:36:42 WIB
+Time : 2026-12-03 15:36:54 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /root
-Subdirectories   : 4
-Files            : 12
-Current Size     : 45.09 KB (46,173 B)
-Total Size       : 1.10 MB (1,149,984 B)
+Target Directory : /root/.local/state/syncthing
+Subdirectories   : 2
+Files            : 7
+Current Size     : 39.23 KB (40,167 B)
+Total Size       : 60.85 KB (62,306 B)
 
 [Subdirectories]
-  2026-12-03 11:36:49   <DIR>          .cache/
-  2025-06-16 20:58:20   <DIR>          .local/
-  2025-05-08 10:11:35   <DIR>          .ssh/
-  2025-06-18 00:21:53   <DIR>          Sync/
+  2026-12-03 13:37:23   <DIR>          __pycache__/
+  2025-06-18 00:21:53   <DIR>          index-v0.14.0.db/
 
 [Files]
-  2026-12-03 13:40:02         32,567 B   .bash_history
-  2025-02-12 21:26:38             18 B   .bash_logout
-  2025-02-12 21:26:38            141 B   .bash_profile
-  2025-02-12 21:26:38            429 B   .bashrc
-  2025-02-12 21:26:38            100 B   .cshrc
-  2025-10-09 10:21:11             72 B   .gitconfig
-  2026-12-03 13:38:12             20 B   .lesshst
-  2026-12-03 11:36:42             24 B   .python_history
-  2025-02-12 21:26:38            129 B   .tcshrc
-  2025-06-16 20:57:36            165 B   .wget-hsts
-  2025-05-08 10:14:08            748 B   anaconda-ks.cfg
-  2025-05-19 21:55:35         11,760 B   index.html
+  2025-06-16 20:58:20            794 B   cert.pem
+  2025-06-18 00:22:29          8,559 B   config.xml
+  2026-12-03 13:34:07         20,936 B   config.xml.py
+  2025-06-16 20:58:20          8,459 B   config.xml.v0
+  2025-06-18 00:21:53            843 B   https-cert.pem
+  2025-06-18 00:21:53            288 B   https-key.pem
+  2025-06-16 20:58:20            288 B   key.pem
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
