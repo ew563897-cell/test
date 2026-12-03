@@ -1,3 +1,0 @@
-upload
-/root/.local/state/syncthing/cert.pem
-_transfers/82bd6dd5_cert.pem
