@@ -1,3 +1,0 @@
-copy
-/root/.local/state/syncthing/asfasfr.txt
-/root/.local/state/syncthing/asfasfr1.txt
