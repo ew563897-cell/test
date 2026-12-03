@@ -1,2 +1,0 @@
-delete
-/root/.local/state/syncthing/asfasfr.txt
