@@ -1,0 +1,8 @@
+=== Agent Startup ===
+Time : 2026-12-03 13:37:30 WIB
+User : root@localhost.localdomain
+
+[Agent Info]
+Status  : Online and polling
+PID     : 3228713
+OS      : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
