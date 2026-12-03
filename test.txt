@@ -1,26 +1,222 @@
-=== Shell Execution Result ===
-Time : 2026-12-03 16:05:14 WIB
+=== Directory and System Info ===
+Time : 2026-12-03 16:06:26 WIB
 User : root@localhost.localdomain
 
-[Execution Summary]
-Command   : /bin/bash -c curl ipinfo.io
-Exit Code : 0
+[Directory Summary]
+Target Directory : /etc
+Subdirectories   : 111
+Files            : 92
+Current Size     : 951.28 KB (974,108 B)
+Total Size       : 32.50 MB (34,082,457 B)
 
-[Output]
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
+[Subdirectories]
+  2025-06-16 20:49:42   <DIR>          .java/
+  2025-06-16 20:50:31   <DIR>          alsa/
+  2025-06-16 20:50:31   <DIR>          alternatives/
+  2025-06-16 20:50:30   <DIR>          asciidoc/
+  2025-05-08 10:16:41   <DIR>          audit/
+  2025-05-08 10:12:06   <DIR>          authselect/
+  2025-06-16 20:52:55   <DIR>          bash_completion.d/
+  2025-04-15 20:53:52   <DIR>          binfmt.d/
+  2025-05-08 10:11:59   <DIR>          cifs-utils/
+  2025-05-19 22:14:03   <DIR>          containers/
+  2025-05-08 10:11:36   <DIR>          cron.d/
+  2021-08-10 03:05:19   <DIR>          cron.daily/
+  2021-08-10 03:05:19   <DIR>          cron.hourly/
+  2021-08-10 03:05:19   <DIR>          cron.monthly/
+  2021-08-10 03:05:19   <DIR>          cron.weekly/
+  2025-05-08 10:11:30   <DIR>          crypto-policies/
+  2025-05-08 10:11:35   <DIR>          dbus-1/
+  2025-06-16 20:49:34   <DIR>          dconf/
+  2025-05-08 10:11:37   <DIR>          debuginfod/
+  2025-05-08 10:13:28   <DIR>          default/
+  2025-05-08 10:11:32   <DIR>          depmod.d/
+  2025-05-08 10:12:01   <DIR>          dhcp/
+  2025-05-08 10:11:28   <DIR>          dnf/
+  2025-03-11 10:55:45   <DIR>          dracut.conf.d/
+  2025-06-16 20:50:16   <DIR>          egl/
+  2025-05-08 10:12:01   <DIR>          firewalld/
+  2025-06-16 20:50:29   <DIR>          flatpak/
+  2025-05-20 11:43:53   <DIR>          fonts/
+  2024-08-01 22:19:57   <DIR>          gcrypt/
+  2025-05-12 23:03:26   <DIR>          gdbinit.d/
+  2025-06-16 20:50:29   <DIR>          geoclue/
+  2025-06-16 20:50:16   <DIR>          glvnd/
+  2023-04-26 18:55:42   <DIR>          gnupg/
+  2025-05-08 10:11:33   <DIR>          groff/
+  2025-05-08 10:11:49   <DIR>          grub.d/
+  2025-05-08 10:11:37   <DIR>          gss/
+  2025-07-21 18:32:41   <DIR>          httpd/
+  2025-06-17 20:33:49   <DIR>          ipsec.d/
+  2024-03-21 00:58:48   <DIR>          issue.d/
+  2025-06-16 20:49:42   <DIR>          java/
+  2024-12-24 11:30:44   <DIR>          jvm/
+  2024-12-24 11:30:44   <DIR>          jvm-common/
+  2025-05-08 10:12:01   <DIR>          kdump/
+  2025-05-08 10:13:29   <DIR>          kernel/
+  2025-05-08 10:11:49   <DIR>          keys/
+  2022-10-17 22:07:25   <DIR>          keyutils/
+  2025-05-08 10:12:01   <DIR>          krb5.conf.d/
+  2025-06-16 20:50:31   <DIR>          ld.so.conf.d/
+  2025-06-17 20:33:49   <DIR>          libibverbs.d/
+  2025-05-08 10:11:30   <DIR>          libnl/
+  2021-08-10 06:36:10   <DIR>          libpaper.d/
+  2025-05-08 10:11:28   <DIR>          libreport/
+  2025-05-08 10:11:28   <DIR>          libssh/
+  2025-06-17 20:33:49   <DIR>          logrotate.d/
+  2025-05-08 10:12:02   <DIR>          lvm/
+  2025-05-08 10:12:02   <DIR>          microcode_ctl/
+  2025-06-17 20:33:43   <DIR>          modprobe.d/
+  2025-04-15 20:53:52   <DIR>          modules-load.d/
+  2024-02-07 15:40:46   <DIR>          motd.d/
+  2025-05-06 01:24:04   <DIR>          NetworkManager/
+  2025-05-08 10:11:37   <DIR>          nftables/
+  2025-05-08 10:28:34   <DIR>          nginx/
+  2025-05-08 10:06:08   <DIR>          nvme/
+  2025-05-08 10:11:37   <DIR>          openldap/
+  2024-06-25 21:23:04   <DIR>          opt/
+  2025-06-16 20:49:39   <DIR>          ostree/
+  2025-06-17 20:33:49   <DIR>          pam.d/
+  2025-06-16 20:50:31   <DIR>          pesign/
+  2025-05-08 10:28:34   <DIR>          php-fpm.d/
+  2025-06-25 13:43:20   <DIR>          php-zts.d/
+  2025-06-25 13:43:20   <DIR>          php.d/
+  2025-05-08 10:11:30   <DIR>          pkcs11/
+  2025-05-19 19:21:20   <DIR>          pkgconfig/
+  2025-06-16 20:50:31   <DIR>          pki/
+  2025-05-08 10:11:29   <DIR>          pm/
+  2025-06-16 20:49:34   <DIR>          polkit-1/
+  2025-06-16 20:50:31   <DIR>          popt.d/
+  2025-06-17 20:33:49   <DIR>          ppp/
+  2025-06-16 20:52:55   <DIR>          profile.d/
+  2025-06-16 20:49:39   <DIR>          pulse/
+  2025-05-08 10:11:35   <DIR>          rc.d/
+  2022-10-17 22:07:25   <DIR>          request-key.d/
+  2025-05-07 21:19:49   <DIR>          rpm/
+  2025-05-07 20:17:06   <DIR>          rsyslog.d/
+  2025-05-08 10:11:59   <DIR>          rwtab.d/
+  2022-09-13 01:17:23   <DIR>          sasl2/
+  2025-05-08 10:11:35   <DIR>          security/
+  2025-05-06 18:53:09   <DIR>          selinux/
+  2025-06-16 20:49:44   <DIR>          sgml/
+  2025-05-08 10:11:29   <DIR>          skel/
+  2025-05-08 10:16:41   <DIR>          ssh/
+  2025-05-08 10:11:31   <DIR>          ssl/
+  2025-05-08 10:11:59   <DIR>          sssd/
+  2024-06-25 21:23:04   <DIR>          statetab.d/
+  2025-04-26 00:26:52   <DIR>          sudoers.d/
+  2025-06-17 20:33:34   <DIR>          sysconfig/
+  2025-06-17 20:33:49   <DIR>          sysctl.d/
+  2025-05-08 10:11:37   <DIR>          systemd/
+  2023-08-21 21:09:25   <DIR>          terminfo/
+  2025-04-15 20:53:52   <DIR>          tmpfiles.d/
+  2025-05-08 10:11:37   <DIR>          tpm2-tss/
+  2025-06-17 20:52:58   <DIR>          udev/
+  2025-06-17 20:33:49   <DIR>          unbound/
+  2025-06-16 20:49:36   <DIR>          UPower/
+  2025-06-16 20:49:40   <DIR>          wireplumber/
+  2025-05-08 10:13:36   <DIR>          X11/
+  2025-06-16 20:49:36   <DIR>          xdg/
+  2025-06-17 20:33:49   <DIR>          xl2tpd/
+  2025-05-20 11:43:52   <DIR>          xml/
+  2025-05-08 10:12:01   <DIR>          yum/
+  2025-06-17 20:29:27   <DIR>          yum.repos.d/
 
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-100   313  100   313    0     0   1190      0 --:--:-- --:--:-- --:--:--  1190
-{
-  "ip": "111.92.168.18",
-  "hostname": "host-111-92-168-18.lifemedia.id",
-  "city": "Jakarta",
-  "region": "Jakarta",
-  "country": "ID",
-  "loc": "-6.1778,106.8269",
-  "org": "AS23671 PT. Sarana InsanMuda Selaras",
-  "postal": "10110",
-  "timezone": "Asia/Jakarta",
-  "readme": "https://ipinfo.io/missingauth"
-}
+[Files]
+  2025-05-08 10:11:32              0 B   .pwd.lock
+  2025-05-20 15:12:53            208 B   .updated
+  2025-05-08 10:13:31             16 B   adjtime
+  2020-06-23 13:11:43          1,529 B   aliases
+  2025-04-23 18:46:14            541 B   anacrontab
+  2024-12-17 21:50:24             55 B   asound.conf
+  2024-02-07 15:40:46          2,658 B   bashrc
+  2024-07-30 20:00:41            535 B   bindresvport.blacklist
+  2024-03-21 00:58:48             24 B   centos-release
+  2024-11-11 16:44:45          1,371 B   chrony.conf
+  2024-11-11 16:44:45            540 B   chrony.keys
+  2025-04-23 18:46:14              0 B   cron.deny
+  2021-08-10 03:05:19            451 B   crontab
+  2025-05-08 10:06:08              0 B   crypttab
+  2024-02-07 15:40:46          1,401 B   csh.cshrc
+  2024-02-07 15:40:46          1,112 B   csh.login
+  2024-12-09 19:50:23          4,673 B   DIR_COLORS
+  2024-12-09 19:50:23          4,755 B   DIR_COLORS.lightbgcolor
+  2025-03-11 10:55:45            117 B   dracut.conf
+  2024-02-07 15:40:46              0 B   environment
+  2020-06-23 13:11:43          1,362 B   ethertypes
+  2020-06-23 13:11:43              0 B   exports
+  2020-06-23 13:11:43             66 B   filesystems
+  2025-05-08 10:06:08            655 B   fstab
+  2024-06-18 06:09:09             38 B   fuse.conf
+  2025-05-12 23:03:26            265 B   gdbinit
+  2021-08-10 04:38:06             94 B   GREP_COLORS
+  2025-06-17 20:33:49            736 B   group
+  2025-06-17 20:33:49            726 B   group-
+  2025-06-17 20:33:49            588 B   gshadow
+  2025-06-17 20:33:49            580 B   gshadow-
+  2020-06-23 13:11:43              9 B   host.conf
+  2025-05-08 10:13:40              1 B   hostname
+  2020-06-23 13:11:43            158 B   hosts
+  2025-04-15 20:53:52            490 B   inittab
+  2020-06-23 13:11:43            943 B   inputrc
+  2025-01-16 12:18:35          1,670 B   ipsec.conf
+  2025-01-16 12:18:35             31 B   ipsec.secrets
+  2024-03-21 00:58:48             23 B   issue
+  2024-03-21 00:58:48             22 B   issue.net
+  2025-05-08 10:12:01          9,077 B   kdump.conf
+  2025-01-29 19:47:24            880 B   krb5.conf
+  2025-11-05 10:17:31         29,531 B   ld.so.cache
+  2021-08-02 19:28:33             28 B   ld.so.conf
+  2025-04-11 21:36:25            191 B   libaudit.conf
+  2021-03-01 21:32:14          2,391 B   libuser.conf
+  2025-05-08 10:13:35             19 B   locale.conf
+  2024-11-05 20:18:18          7,779 B   login.defs
+  2020-06-07 21:39:56            496 B   logrotate.conf
+  2025-05-08 10:11:35             33 B   machine-id
+  2023-11-29 23:46:34            111 B   magic
+  2020-04-22 13:42:40            272 B   mailcap
+  2025-04-18 13:38:35          5,122 B   makedumpfile.conf.sample
+  2022-09-20 23:05:35          5,235 B   man_db.conf
+  2020-04-22 13:42:40         67,454 B   mime.types
+  2025-01-25 03:06:52          1,208 B   mke2fs.conf
+  2020-06-23 13:11:43              0 B   motd
+  2024-12-11 16:50:30         10,373 B   nanorc
+  2024-07-30 20:00:41            767 B   netconfig
+  2020-06-23 13:11:43             58 B   networks
+  2025-05-08 10:11:32          2,124 B   nsswitch.conf
+  2025-04-23 10:24:02          2,108 B   nsswitch.conf.bak
+  2021-08-10 06:36:10             68 B   papersize
+  2025-06-17 20:33:49          1,686 B   passwd
+  2025-06-16 20:59:51          1,616 B   passwd-
+  2025-03-18 13:54:41          4,937 B   php-fpm.conf
+  2025-05-19 18:47:22         63,250 B   php.ini
+  2020-06-23 13:11:43            233 B   printcap
+  2024-02-07 15:40:46          1,899 B   profile
+  2020-06-23 13:11:43          6,568 B   protocols
+  2022-10-17 22:07:25          1,787 B   request-key.conf
+  2026-05-12 10:07:06             49 B   resolv.conf
+  2021-08-02 08:33:43          1,634 B   rpc
+  2025-05-07 20:14:04          3,380 B   rsyslog.conf
+  2020-06-23 13:11:43        692,252 B   services
+  2025-04-29 12:57:55            216 B   sestatus.conf
+  2025-06-17 20:33:49            885 B   shadow
+  2025-06-16 20:59:51            862 B   shadow-
+  2020-06-23 13:11:43             44 B   shells
+  2025-06-16 20:59:52             42 B   subgid
+  2025-05-08 10:13:40             20 B   subgid-
+  2025-06-16 20:59:52             42 B   subuid
+  2025-05-08 10:13:40             20 B   subuid-
+  2025-04-26 00:24:32          3,181 B   sudo-ldap.conf
+  2025-04-26 00:26:54          3,983 B   sudo.conf
+  2025-04-26 00:24:32          4,328 B   sudoers
+  2025-04-15 20:53:52            449 B   sysctl.conf
+  2024-03-21 00:58:48             23 B   system-release-cpe
+  2025-05-08 10:13:36             28 B   vconsole.conf
+  2024-08-05 22:39:22          1,184 B   virc
+  2024-07-15 18:16:10          4,925 B   wgetrc
+  2021-08-10 02:30:34            817 B   xattr.conf
+
+[System Environment]
+OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
+Machine Name : localhost.localdomain
+User Name    : root
