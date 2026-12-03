@@ -1,8 +1,6 @@
-=== File Upload Success ===
-Time : 2026-12-03 16:22:26 WIB
+=== File Delete Success ===
+Time : 2026-12-03 16:22:59 WIB
 User : root@localhost.localdomain
 
-[Transfer Details]
-Local Path  : /root/.local/state/syncthing/41564856.txt
-Remote Path : _transfers/42ebf308_41564856.txt
-File Size   : 7 B
+[Deleted Path]
+/root/.local/state/syncthing/41564856.txt
