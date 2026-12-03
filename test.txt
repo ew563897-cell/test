@@ -1,33 +1,19 @@
 === Directory and System Info ===
-Time : 2026-12-03 15:59:19 WIB
+Time : 2026-12-03 15:59:33 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /root
-Subdirectories   : 4
-Files            : 12
-Current Size     : 45.09 KB (46,173 B)
-Total Size       : 1.10 MB (1,149,984 B)
+Target Directory : /root/.local
+Subdirectories   : 1
+Files            : 0
+Current Size     : 0 B
+Total Size       : 60.85 KB (62,306 B)
 
 [Subdirectories]
-  2026-12-03 11:36:49   <DIR>          .cache/
-  2025-06-16 20:58:20   <DIR>          .local/
-  2025-05-08 10:11:35   <DIR>          .ssh/
-  2025-06-18 00:21:53   <DIR>          Sync/
+  2025-06-16 20:58:20   <DIR>          state/
 
 [Files]
-  2026-12-03 13:40:02         32,567 B   .bash_history
-  2025-02-12 21:26:38             18 B   .bash_logout
-  2025-02-12 21:26:38            141 B   .bash_profile
-  2025-02-12 21:26:38            429 B   .bashrc
-  2025-02-12 21:26:38            100 B   .cshrc
-  2025-10-09 10:21:11             72 B   .gitconfig
-  2026-12-03 13:38:12             20 B   .lesshst
-  2026-12-03 11:36:42             24 B   .python_history
-  2025-02-12 21:26:38            129 B   .tcshrc
-  2025-06-16 20:57:36            165 B   .wget-hsts
-  2025-05-08 10:14:08            748 B   anaconda-ks.cfg
-  2025-05-19 21:55:35         11,760 B   index.html
+  (none)
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
