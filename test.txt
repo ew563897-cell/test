@@ -1,16 +1,32 @@
 === Directory and System Info ===
-Time : 2026-12-03 16:16:12 WIB
+Time : 2026-12-03 16:16:41 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /home/syncuser/Sync/.stfolder
-Subdirectories   : 0
+Target Directory : /
+Subdirectories   : 17
 Files            : 0
 Current Size     : 0 B
-Total Size       : 0 B
+Total Size       : 128.01 TB (140,749,368,391,968 B)
 
 [Subdirectories]
-  (none)
+  2024-06-25 21:23:04   <DIR>          afs/
+  2025-06-16 21:22:12   <DIR>          backup/
+  2025-06-17 20:53:15   <DIR>          boot/
+  2026-11-20 07:23:01   <DIR>          dev/
+  2026-05-12 10:07:06   <DIR>          etc/
+  2025-06-16 20:59:52   <DIR>          home/
+  2024-06-25 21:23:04   <DIR>          media/
+  2024-06-25 21:23:04   <DIR>          mnt/
+  2025-05-08 10:24:32   <DIR>          opt/
+  2025-11-03 10:23:56   <DIR>          proc/
+  2026-12-03 13:40:02   <DIR>          root/
+  2025-11-05 10:18:01   <DIR>          run/
+  2024-06-25 21:23:04   <DIR>          srv/
+  2025-11-03 10:23:58   <DIR>          sys/
+  2026-12-03 14:16:13   <DIR>          tmp/
+  2025-05-20 15:12:53   <DIR>          usr/
+  2025-06-17 20:52:59   <DIR>          var/
 
 [Files]
   (none)
