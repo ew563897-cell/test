@@ -1,10 +1,22 @@
-=== Shell Execution Result ===
-Time : 2026-12-03 15:36:03 WIB
+=== Directory and System Info ===
+Time : 2026-12-03 15:36:29 WIB
 User : root@localhost.localdomain
 
-[Execution Summary]
-Command   : /bin/bash -c whoami
-Exit Code : 0
+[Directory Summary]
+Target Directory : /home
+Subdirectories   : 2
+Files            : 0
+Current Size     : 0 B
+Total Size       : 1.27 GB (1,366,658,207 B)
 
-[Output]
-root
+[Subdirectories]
+  2026-11-09 04:26:14   <DIR>          dhemit/
+  2025-06-16 21:02:37   <DIR>          syncuser/
+
+[Files]
+  (none)
+
+[System Environment]
+OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
+Machine Name : localhost.localdomain
+User Name    : root
