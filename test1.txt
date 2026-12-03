@@ -1,2 +1,2 @@
 dir
-/root/.local
+/root/.local/state/syncthing
