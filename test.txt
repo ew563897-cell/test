@@ -1,8 +1,75 @@
-=== Agent Startup ===
-Time : 2026-12-03 13:37:30 WIB
+=== Directory and System Info ===
+Time : 2026-12-03 13:39:00 WIB
 User : root@localhost.localdomain
 
-[Agent Info]
-Status  : Online and polling
-PID     : 3228713
-OS      : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
+[Directory Summary]
+Target Directory : /var/log
+Subdirectories   : 9
+Files            : 47
+Current Size     : 13.09 MB (13,722,320 B)
+Total Size       : 106.33 MB (111,499,697 B)
+
+[Subdirectories]
+  2025-05-08 10:14:10   <DIR>          anaconda/
+  2026-11-07 04:38:02   <DIR>          audit/
+  2024-11-11 16:44:51   <DIR>          chrony/
+  2026-11-29 00:00:04   <DIR>          httpd/
+  2026-05-12 11:28:28   <DIR>          pgadmin/
+  2026-11-29 00:00:04   <DIR>          php-fpm/
+  2021-08-10 10:34:18   <DIR>          ppp/
+  2025-05-08 10:11:35   <DIR>          private/
+  2026-11-29 00:00:04   <DIR>          sssd/
+
+[Files]
+  2026-12-03 10:40:47          1,152 B   btmp
+  2026-11-01 00:00:00              0 B   btmp-20261201
+  2026-12-03 13:01:01         42,540 B   cron
+  2026-11-07 23:01:02         62,528 B   cron-20261108
+  2026-11-14 23:01:02         62,273 B   cron-20261115
+  2026-11-21 23:01:02         62,273 B   cron-20261122
+  2026-11-28 23:01:02         62,856 B   cron-20261129
+  2026-12-03 12:27:53        371,331 B   dnf.librepo.log
+  2026-11-18 18:55:52      1,048,452 B   dnf.librepo.log.1
+  2026-10-09 17:45:31      1,048,506 B   dnf.librepo.log.2
+  2026-08-28 01:17:44      1,048,549 B   dnf.librepo.log.3
+  2026-07-08 12:35:04      1,048,429 B   dnf.librepo.log.4
+  2026-12-03 12:27:53        489,051 B   dnf.log
+  2026-11-24 18:51:44      1,048,499 B   dnf.log.1
+  2026-11-06 04:11:10      1,048,507 B   dnf.log.2
+  2026-10-18 12:13:57      1,048,229 B   dnf.log.3
+  2026-09-29 13:14:07      1,048,534 B   dnf.log.4
+  2026-12-03 12:27:53        573,990 B   dnf.rpm.log
+  2025-05-20 17:49:36            268 B   firewalld
+  2026-12-03 11:36:32          1,800 B   hawkey.log
+  2026-11-07 21:07:25          2,640 B   hawkey.log-20261108
+  2026-11-14 20:14:44          2,700 B   hawkey.log-20261115
+  2026-11-21 22:28:32          2,760 B   hawkey.log-20261122
+  2026-11-28 21:48:35          2,640 B   hawkey.log-20261129
+  2026-12-03 13:36:07        292,584 B   lastlog
+  2026-11-29 00:00:04              0 B   maillog
+  2026-11-01 00:00:00              0 B   maillog-20261108
+  2026-11-08 00:00:04              0 B   maillog-20261115
+  2026-11-15 00:00:01              0 B   maillog-20261122
+  2026-11-22 00:00:02              0 B   maillog-20261129
+  2026-12-03 13:37:30        192,480 B   messages
+  2026-11-07 23:57:38        716,662 B   messages-20261108
+  2026-11-14 23:52:39        678,996 B   messages-20261115
+  2026-11-21 23:53:19        726,280 B   messages-20261122
+  2026-11-28 23:53:45        509,524 B   messages-20261129
+  2026-12-03 13:36:08         14,109 B   secure
+  2026-11-07 05:44:08        193,565 B   secure-20261108
+  2026-11-13 10:01:08        144,429 B   secure-20261115
+  2026-11-15 00:00:01              0 B   secure-20261122
+  2026-11-22 00:00:02              0 B   secure-20261129
+  2026-11-29 00:00:04              0 B   spooler
+  2026-11-01 00:00:00              0 B   spooler-20261108
+  2026-11-08 00:00:04              0 B   spooler-20261115
+  2026-11-15 00:00:01              0 B   spooler-20261122
+  2026-11-22 00:00:02              0 B   spooler-20261129
+  2025-05-08 10:11:35              0 B   tallylog
+  2026-12-03 13:36:03        125,184 B   wtmp
+
+[System Environment]
+OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
+Machine Name : localhost.localdomain
+User Name    : root
