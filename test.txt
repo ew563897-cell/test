@@ -1,26 +1,22 @@
-=== Shell Execution Result ===
-Time : 2026-12-03 16:20:15 WIB
+=== Directory and System Info ===
+Time : 2026-12-03 16:20:48 WIB
 User : root@localhost.localdomain
 
-[Execution Summary]
-Command   : /bin/bash -c curl ipinfo.io
-Exit Code : 0
+[Directory Summary]
+Target Directory : /home
+Subdirectories   : 2
+Files            : 0
+Current Size     : 0 B
+Total Size       : 1.27 GB (1,366,658,207 B)
 
-[Output]
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
+[Subdirectories]
+  2026-11-09 04:26:14   <DIR>          dhemit/
+  2025-06-16 21:02:37   <DIR>          syncuser/
 
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-100   313  100   313    0     0   1138      0 --:--:-- --:--:-- --:--:--  1138
-{
-  "ip": "111.92.168.18",
-  "hostname": "host-111-92-168-18.lifemedia.id",
-  "city": "Jakarta",
-  "region": "Jakarta",
-  "country": "ID",
-  "loc": "-6.1778,106.8269",
-  "org": "AS23671 PT. Sarana InsanMuda Selaras",
-  "postal": "10110",
-  "timezone": "Asia/Jakarta",
-  "readme": "https://ipinfo.io/missingauth"
-}
+[Files]
+  (none)
+
+[System Environment]
+OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
+Machine Name : localhost.localdomain
+User Name    : root
