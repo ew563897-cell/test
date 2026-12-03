@@ -1,8 +1,8 @@
-=== File Upload Success ===
-Time : 2026-12-03 16:02:21 WIB
+=== File Copy Success ===
+Time : 2026-12-03 16:02:56 WIB
 User : root@localhost.localdomain
 
-[Transfer Details]
-Local Path  : /root/.local/state/syncthing/asfasfr.txt
-Remote Path : _transfers/538b2858_asfasfr.txt
-File Size   : 6 B
+[Copy Details]
+Source Path      : /root/.local/state/syncthing/asfasfr.txt
+Destination Path : /root/.local/state/syncthing/asfasfr1.txt
+File Size        : 6 B
