@@ -1,23 +1,19 @@
 === Directory and System Info ===
-Time : 2026-12-03 16:15:43 WIB
+Time : 2026-12-03 16:15:57 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /home/syncuser
-Subdirectories   : 2
-Files            : 4
-Current Size     : 656 B
-Total Size       : 32.95 KB (33,745 B)
+Target Directory : /home/syncuser/Sync
+Subdirectories   : 1
+Files            : 0
+Current Size     : 0 B
+Total Size       : 0 B
 
 [Subdirectories]
-  2025-06-16 21:02:34   <DIR>          .local/
-  2025-06-16 21:02:37   <DIR>          Sync/
+  2025-06-16 21:02:37   <DIR>          .stfolder/
 
 [Files]
-  2025-06-16 21:01:31              5 B   .bash_history
-  2024-02-15 22:31:33             18 B   .bash_logout
-  2024-02-15 22:31:33            141 B   .bash_profile
-  2024-02-15 22:31:33            492 B   .bashrc
+  (none)
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
