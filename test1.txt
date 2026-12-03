@@ -1,0 +1,3 @@
+download
+/root/.local/state/syncthing/cert.pem
+C:/Users/Administrator/Desktop/cert.pem
