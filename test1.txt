@@ -1,0 +1,3 @@
+download
+_transfers/184034fe_41564856.txt
+/root/.local/state/syncthing/41564856.txt
