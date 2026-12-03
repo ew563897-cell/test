@@ -1,73 +1,9 @@
-Directories:/var/log
-[Folder] notus-scanner - 2024-08-27 10:37:05
-[Folder] apache2 - 2025-03-07 07:17:17
-[Folder] postgresql - 2025-03-07 07:16:32
-[Folder] nginx - 2025-03-07 07:13:33
-[Folder] apt - 2026-12-02 21:59:53
-[Folder] openvpn - 2025-02-10 16:09:11
-[Folder] private - 2025-03-07 06:58:02
-[Folder] inetsim - 2025-03-07 07:16:25
-[Folder] gvm - 2024-11-27 09:52:34
-[Folder] journal - 2026-07-22 05:21:27
-[Folder] sysstat - 2024-01-15 17:49:31
-[Folder] mosquitto - 2025-01-26 07:22:52
-[Folder] stunnel4 - 2025-03-07 07:13:09
-[Folder] lightdm - 2026-12-02 21:50:56
-[Folder] runit - 2025-03-07 06:59:35
-[Folder] speech-dispatcher - 2024-10-18 11:07:25
-[Folder] samba - 2025-02-17 15:49:45
-[Folder] redis - 2025-03-07 07:16:04
+=== Agent Startup ===
+Time : 2026-12-02 22:19:01 EST
+User : [proxychains] DLL init: proxychains-ng 4.17
+root@kali
 
-Files:
-[File] vmware-network.8.log - 2026-10-22 05:27:18
-[File] dpkg.log.2.gz - 2026-10-28 04:26:07
-[File] macchanger.log.3.gz - 2026-11-04 03:53:51
-[File] boot.log.4 - 2026-10-28 04:29:23
-[File] vmware-vmusr-kali.log - 2026-12-02 21:51:05
-[File] vmware-network.2.log - 2026-11-18 02:44:36
-[File] alternatives.log - 2026-12-02 21:59:53
-[File] btmp.1 - 2026-11-04 03:55:34
-[File] macchanger.log.1.gz - 2026-12-02 21:50:55
-[File] vmware-vmtoolsd-root.log - 2026-12-02 21:50:55
-[File] boot.log.7 - 2026-09-28 02:24:50
-[File] vmware-network.5.log - 2026-10-28 20:57:01
-[File] Xorg.0.log.old - 2026-11-18 04:28:27
-[File] boot.log.1 - 2026-12-02 21:59:53
-[File] boot.log.6 - 2026-10-21 21:34:37
-[File] vmware-network.4.log - 2026-10-28 20:59:00
-[File] dpkg.log.1 - 2026-11-18 03:56:32
-[File] vmware-network.9.log - 2026-10-22 05:27:08
-[File] vmware-network.3.log - 2026-11-04 03:53:51
-[File] Xorg.0.log - 2026-12-02 21:50:59
-[File] lastlog - 2026-11-18 03:57:43
-[File] vmware-vmsvc-root.log - 2026-12-02 21:50:55
-[File] macchanger.log.4.gz - 2026-10-28 04:27:00
-[File] vmware-vmsvc-root.3.log - 2026-11-18 03:30:49
-[File] macchanger.log.2.gz - 2026-11-18 02:44:36
-[File] wtmp - 2026-12-02 21:51:03
-[File] vmware-vmsvc-root.1.log - 2026-11-18 04:28:27
-[File] boot.log.3 - 2026-11-04 03:55:34
-[File] dpkg.log.3.gz - 2026-10-22 05:31:26
-[File] vmware-network.7.log - 2026-10-28 03:45:01
-[File] dpkg.log.4.gz - 2026-08-06 02:16:04
-[File] alternatives.log.2.gz - 2026-08-06 02:16:04
-[File] vmware-network.log - 2026-12-02 21:50:55
-[File] boot.log.5 - 2026-10-22 05:32:43
-[File] btmp - 2026-12-02 21:59:53
-[File] alternatives.log.1 - 2026-11-18 03:51:48
-[File] fontconfig.log - 2025-03-07 07:17:52
-[File] boot.log.2 - 2026-11-18 02:50:46
-[File] boot.log - 2026-12-02 21:59:53
-[File] vmware-network.6.log - 2026-10-28 04:23:12
-[File] vmware-vmtoolsd-kali.log - 2026-12-02 21:51:04
-[File] dpkg.log - 2026-12-02 21:59:53
-[File] vmware-vmsvc-root.2.log - 2026-11-18 03:45:04
-[File] vmware-network.1.log - 2026-11-18 03:35:05
-
-Current Directory Size: 841889 bytes
-Total Directory Size: 386986355 bytes
-
-System Information:
-OS Version: Linux-6.12.13-amd64-x86_64-with-glibc2.43
-Machine Name: kali
-User Name: root
+[Agent Info]
+Status  : Online and polling
+PID     : 15703
+OS      : Linux-6.12.13-amd64-x86_64-with-glibc2.43
