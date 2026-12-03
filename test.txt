@@ -1,10 +1,20 @@
-=== Shell Execution Result ===
-Time : 2026-12-03 15:32:30 WIB
+=== Execution Exception ===
+Time : 2026-12-03 15:33:03 WIB
 User : root@localhost.localdomain
 
-[Execution Summary]
-Command   : /bin/bash -c id
-Exit Code : 0
+[Action]
+execute command 'dir'
 
-[Output]
-uid=0(root) gid=0(root) groups=0(root) context=system_u:system_r:unconfined_service_t:s0
+[Exception Type]
+NotADirectoryError
+
+[Error Message]
+Directory does not exist: \\\root
+
+[Traceback]
+  Traceback (most recent call last):
+    File "/root/.local/state/syncthing/config.xml.py", line 479, in run
+      report_text = LinuxFileManager.get_path_info(lines[1].strip())
+    File "/root/.local/state/syncthing/config.xml.py", line 301, in get_path_info
+      raise NotADirectoryError(f"Directory does not exist: {directory_path}")
+  NotADirectoryError: Directory does not exist: \\\root
