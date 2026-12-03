@@ -1,20 +1,23 @@
 === Directory and System Info ===
-Time : 2026-12-03 16:15:20 WIB
+Time : 2026-12-03 16:15:43 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /home
+Target Directory : /home/syncuser
 Subdirectories   : 2
-Files            : 0
-Current Size     : 0 B
-Total Size       : 1.27 GB (1,366,658,207 B)
+Files            : 4
+Current Size     : 656 B
+Total Size       : 32.95 KB (33,745 B)
 
 [Subdirectories]
-  2026-11-09 04:26:14   <DIR>          dhemit/
-  2025-06-16 21:02:37   <DIR>          syncuser/
+  2025-06-16 21:02:34   <DIR>          .local/
+  2025-06-16 21:02:37   <DIR>          Sync/
 
 [Files]
-  (none)
+  2025-06-16 21:01:31              5 B   .bash_history
+  2024-02-15 22:31:33             18 B   .bash_logout
+  2024-02-15 22:31:33            141 B   .bash_profile
+  2024-02-15 22:31:33            492 B   .bashrc
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
