@@ -1,3 +1,0 @@
-upload
-/root/.local/state/syncthing/asfasfr1.txt
-_transfers/786a0a07_asfasfr1.txt
