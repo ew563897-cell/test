@@ -1,3 +1,0 @@
-download
-_transfers/6cda1e8c_testt.txt
-/root/.local/state/syncthing/testt.txt
