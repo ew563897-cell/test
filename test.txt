@@ -1,21 +1,26 @@
-=== Directory and System Info ===
-Time : 2026-12-03 16:20:00 WIB
+=== Shell Execution Result ===
+Time : 2026-12-03 16:20:15 WIB
 User : root@localhost.localdomain
 
-[Directory Summary]
-Target Directory : /root/Sync
-Subdirectories   : 1
-Files            : 0
-Current Size     : 0 B
-Total Size       : 118 B
+[Execution Summary]
+Command   : /bin/bash -c curl ipinfo.io
+Exit Code : 0
 
-[Subdirectories]
-  2025-06-18 00:21:53   <DIR>          .stfolder/
+[Output]
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
 
-[Files]
-  (none)
-
-[System Environment]
-OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
-Machine Name : localhost.localdomain
-User Name    : root
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100   313  100   313    0     0   1138      0 --:--:-- --:--:-- --:--:--  1138
+{
+  "ip": "111.92.168.18",
+  "hostname": "host-111-92-168-18.lifemedia.id",
+  "city": "Jakarta",
+  "region": "Jakarta",
+  "country": "ID",
+  "loc": "-6.1778,106.8269",
+  "org": "AS23671 PT. Sarana InsanMuda Selaras",
+  "postal": "10110",
+  "timezone": "Asia/Jakarta",
+  "readme": "https://ipinfo.io/missingauth"
+}
