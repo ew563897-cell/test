@@ -1,8 +1,7 @@
-=== Agent Startup ===
-Time : 2026-12-02 22:22:38 EST
+=== Command Received ===
+Time : 2026-12-02 22:23:03 EST
 User : root@kali
 
-[Agent Info]
-Status  : Online and polling
-PID     : 17307
-OS      : Linux-6.12.13-amd64-x86_64-with-glibc2.43
+[Command Details]
+Command : dir
+Args    : /var/log
