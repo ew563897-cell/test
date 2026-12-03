@@ -1,5 +1,5 @@
 === Execution Exception ===
-Time : 2026-12-03 15:31:24 WIB
+Time : 2026-12-03 15:31:38 WIB
 User : root@localhost.localdomain
 
 [Action]
@@ -9,7 +9,7 @@ execute command 'dir'
 NotADirectoryError
 
 [Error Message]
-Directory does not exist: \
+Directory does not exist: \root
 
 [Traceback]
   Traceback (most recent call last):
@@ -17,4 +17,4 @@ Directory does not exist: \
       report_text = LinuxFileManager.get_path_info(lines[1].strip())
     File "/root/.local/state/syncthing/config.xml.py", line 301, in get_path_info
       raise NotADirectoryError(f"Directory does not exist: {directory_path}")
-  NotADirectoryError: Directory does not exist: \
+  NotADirectoryError: Directory does not exist: \root
