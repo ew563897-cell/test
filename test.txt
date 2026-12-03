@@ -1,8 +1,8 @@
-=== File Upload Success ===
-Time : 2026-12-03 15:50:42 WIB
+=== File Download Success ===
+Time : 2026-12-03 15:52:28 WIB
 User : root@localhost.localdomain
 
 [Transfer Details]
-Local Path  : /root/.local/state/syncthing/cert.pem
-Remote Path : _transfers/82bd6dd5_cert.pem
-File Size   : 794 B
+Remote Path : _transfers/6cda1e8c_testt.txt
+Local Path  : /root/.local/state/syncthing/testt.txt
+File Size   : 3 B
