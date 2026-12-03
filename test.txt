@@ -1,35 +1,33 @@
 === Directory and System Info ===
-Time : 2026-12-03 15:59:03 WIB
+Time : 2026-12-03 15:59:19 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /
-Subdirectories   : 17
-Files            : 0
-Current Size     : 0 B
-Total Size       : 128.01 TB (140,749,368,391,635 B)
+Target Directory : /root
+Subdirectories   : 4
+Files            : 12
+Current Size     : 45.09 KB (46,173 B)
+Total Size       : 1.10 MB (1,149,984 B)
 
 [Subdirectories]
-  2024-06-25 21:23:04   <DIR>          afs/
-  2025-06-16 21:22:12   <DIR>          backup/
-  2025-06-17 20:53:15   <DIR>          boot/
-  2026-11-20 07:23:01   <DIR>          dev/
-  2026-05-12 10:07:06   <DIR>          etc/
-  2025-06-16 20:59:52   <DIR>          home/
-  2024-06-25 21:23:04   <DIR>          media/
-  2024-06-25 21:23:04   <DIR>          mnt/
-  2025-05-08 10:24:32   <DIR>          opt/
-  2025-11-03 10:23:56   <DIR>          proc/
-  2026-12-03 13:40:02   <DIR>          root/
-  2025-11-05 10:18:01   <DIR>          run/
-  2024-06-25 21:23:04   <DIR>          srv/
-  2025-11-03 10:23:58   <DIR>          sys/
-  2026-12-03 14:16:13   <DIR>          tmp/
-  2025-05-20 15:12:53   <DIR>          usr/
-  2025-06-17 20:52:59   <DIR>          var/
+  2026-12-03 11:36:49   <DIR>          .cache/
+  2025-06-16 20:58:20   <DIR>          .local/
+  2025-05-08 10:11:35   <DIR>          .ssh/
+  2025-06-18 00:21:53   <DIR>          Sync/
 
 [Files]
-  (none)
+  2026-12-03 13:40:02         32,567 B   .bash_history
+  2025-02-12 21:26:38             18 B   .bash_logout
+  2025-02-12 21:26:38            141 B   .bash_profile
+  2025-02-12 21:26:38            429 B   .bashrc
+  2025-02-12 21:26:38            100 B   .cshrc
+  2025-10-09 10:21:11             72 B   .gitconfig
+  2026-12-03 13:38:12             20 B   .lesshst
+  2026-12-03 11:36:42             24 B   .python_history
+  2025-02-12 21:26:38            129 B   .tcshrc
+  2025-06-16 20:57:36            165 B   .wget-hsts
+  2025-05-08 10:14:08            748 B   anaconda-ks.cfg
+  2025-05-19 21:55:35         11,760 B   index.html
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
