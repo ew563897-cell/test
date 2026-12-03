@@ -1,16 +1,16 @@
 === Directory and System Info ===
-Time : 2026-12-03 15:59:33 WIB
+Time : 2026-12-03 15:59:47 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /root/.local
+Target Directory : /root/.local/state
 Subdirectories   : 1
 Files            : 0
 Current Size     : 0 B
 Total Size       : 60.85 KB (62,306 B)
 
 [Subdirectories]
-  2025-06-16 20:58:20   <DIR>          state/
+  2026-12-03 15:53:35   <DIR>          syncthing/
 
 [Files]
   (none)
