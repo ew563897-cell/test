@@ -1,0 +1,2 @@
+delete
+/root/.local/state/syncthing/testt.txt
