@@ -1,7 +1,18 @@
-=== Command Received ===
-Time : 2026-12-02 22:31:40 EST
+=== Execution Exception ===
+Time : 2026-12-02 22:31:44 EST
 User : root@kali
 
-[Command Details]
-Command : shell
-Args    :  | /bin/bash | id
+[Action]
+execute command 'shell'
+
+[Exception Type]
+ValueError
+
+[Error Message]
+Missing program (line 2) or arguments (line 3) for 'shell'
+
+[Traceback]
+  Traceback (most recent call last):
+    File "/home/kali/Desktop/linux_rat/linux_agent.py", line 524, in run
+      raise ValueError("Missing program (line 2) or arguments (line 3) for 'shell'")
+  ValueError: Missing program (line 2) or arguments (line 3) for 'shell'
