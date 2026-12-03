@@ -1,8 +1,6 @@
-=== File Upload Success ===
-Time : 2026-12-03 16:03:38 WIB
+=== File Delete Success ===
+Time : 2026-12-03 16:03:54 WIB
 User : root@localhost.localdomain
 
-[Transfer Details]
-Local Path  : /root/.local/state/syncthing/asfasfr1.txt
-Remote Path : _transfers/786a0a07_asfasfr1.txt
-File Size   : 6 B
+[Deleted Path]
+/root/.local/state/syncthing/asfasfr1.txt
