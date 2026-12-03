@@ -1,26 +1,27 @@
 === Directory and System Info ===
-Time : 2026-12-03 16:23:12 WIB
+Time : 2026-12-03 16:27:35 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /root/.local/state/syncthing
-Subdirectories   : 2
-Files            : 7
-Current Size     : 39.23 KB (40,167 B)
-Total Size       : 60.85 KB (62,306 B)
+Target Directory : /tmp
+Subdirectories   : 7
+Files            : 3
+Current Size     : 64 B
+Total Size       : 2.96 KB (3,034 B)
 
 [Subdirectories]
-  2026-12-03 13:37:23   <DIR>          __pycache__/
-  2025-06-18 00:21:53   <DIR>          index-v0.14.0.db/
+  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-chronyd.service-EA2mNP/
+  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-dbus-broker.service-hyuyVM/
+  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-httpd.service-QAmHmI/
+  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-irqbalance.service-H7GtCe/
+  2025-11-03 10:24:06   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-kdump.service-Y91WKX/
+  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-php-fpm.service-wPSUiw/
+  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-systemd-logind.service-mZVAcs/
 
 [Files]
-  2025-06-16 20:58:20            794 B   cert.pem
-  2025-06-18 00:22:29          8,559 B   config.xml
-  2026-12-03 13:34:07         20,936 B   config.xml.py
-  2025-06-16 20:58:20          8,459 B   config.xml.v0
-  2025-06-18 00:21:53            843 B   https-cert.pem
-  2025-06-18 00:21:53            288 B   https-key.pem
-  2025-06-16 20:58:20            288 B   key.pem
+  2026-12-03 15:52:37             49 B   .s.PGSQL.5432.lock
+  2026-12-03 13:37:30              8 B   linux_agent_root_9d9ffce90e77.lock
+  2026-12-03 13:21:53              7 B   syncthing_config_agent.lock
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
