@@ -1,3 +1,0 @@
-download
-_transfers/f90063ea_asfasfr.txt
-/root/.local/state/syncthing/asfasfr.txt
