@@ -1,81 +1,8 @@
-=== Directory and System Info ===
-Time : 2026-12-02 22:23:12 EST
+=== Agent Startup ===
+Time : 2026-12-02 22:27:14 EST
 User : root@kali
 
-[Directory Summary]
-Target Directory : /var/log
-Subdirectories   : 18
-Files            : 44
-Current Size     : 822.16 KB (841,889 B)
-Total Size       : 369.06 MB (386,986,355 B)
-
-[Subdirectories]
-  2025-03-07 07:17:17   <DIR>          apache2/
-  2026-12-02 21:59:53   <DIR>          apt/
-  2024-11-27 09:52:34   <DIR>          gvm/
-  2025-03-07 07:16:25   <DIR>          inetsim/
-  2026-07-22 05:21:27   <DIR>          journal/
-  2026-12-02 21:50:56   <DIR>          lightdm/
-  2025-01-26 07:22:52   <DIR>          mosquitto/
-  2025-03-07 07:13:33   <DIR>          nginx/
-  2024-08-27 10:37:05   <DIR>          notus-scanner/
-  2025-02-10 16:09:11   <DIR>          openvpn/
-  2025-03-07 07:16:32   <DIR>          postgresql/
-  2025-03-07 06:58:02   <DIR>          private/
-  2025-03-07 07:16:04   <DIR>          redis/
-  2025-03-07 06:59:35   <DIR>          runit/
-  2025-02-17 15:49:45   <DIR>          samba/
-  2024-10-18 11:07:25   <DIR>          speech-dispatcher/
-  2025-03-07 07:13:09   <DIR>          stunnel4/
-  2024-01-15 17:49:31   <DIR>          sysstat/
-
-[Files]
-  2026-12-02 21:59:53              0 B   alternatives.log
-  2026-11-18 03:51:48          4,298 B   alternatives.log.1
-  2026-08-06 02:16:04          8,578 B   alternatives.log.2.gz
-  2026-12-02 21:59:53              0 B   boot.log
-  2026-12-02 21:59:53         25,658 B   boot.log.1
-  2026-11-18 02:50:46          6,763 B   boot.log.2
-  2026-11-04 03:55:34         13,004 B   boot.log.3
-  2026-10-28 04:29:23         34,307 B   boot.log.4
-  2026-10-22 05:32:43         18,928 B   boot.log.5
-  2026-10-21 21:34:37         13,856 B   boot.log.6
-  2026-09-28 02:24:50          6,626 B   boot.log.7
-  2026-12-02 21:59:53              0 B   btmp
-  2026-11-04 03:55:34              0 B   btmp.1
-  2026-12-02 21:59:53              0 B   dpkg.log
-  2026-11-18 03:56:32         45,753 B   dpkg.log.1
-  2026-10-28 04:26:07          2,743 B   dpkg.log.2.gz
-  2026-10-22 05:31:26            314 B   dpkg.log.3.gz
-  2026-08-06 02:16:04        147,634 B   dpkg.log.4.gz
-  2025-03-07 07:17:52          7,366 B   fontconfig.log
-  2026-11-18 03:57:43        292,292 B   lastlog
-  2026-12-02 21:50:55             61 B   macchanger.log.1.gz
-  2026-11-18 02:44:36             59 B   macchanger.log.2.gz
-  2026-11-04 03:53:51             59 B   macchanger.log.3.gz
-  2026-10-28 04:27:00             64 B   macchanger.log.4.gz
-  2026-11-18 03:35:05            195 B   vmware-network.1.log
-  2026-11-18 02:44:36            195 B   vmware-network.2.log
-  2026-11-04 03:53:51            193 B   vmware-network.3.log
-  2026-10-28 20:59:00            195 B   vmware-network.4.log
-  2026-10-28 20:57:01            253 B   vmware-network.5.log
-  2026-10-28 04:23:12            195 B   vmware-network.6.log
-  2026-10-28 03:45:01            195 B   vmware-network.7.log
-  2026-10-22 05:27:18            195 B   vmware-network.8.log
-  2026-10-22 05:27:08            253 B   vmware-network.9.log
-  2026-12-02 21:50:55            193 B   vmware-network.log
-  2026-11-18 04:28:27          2,666 B   vmware-vmsvc-root.1.log
-  2026-11-18 03:45:04          3,738 B   vmware-vmsvc-root.2.log
-  2026-11-18 03:30:49          2,666 B   vmware-vmsvc-root.3.log
-  2026-12-02 21:50:55          2,652 B   vmware-vmsvc-root.log
-  2026-12-02 21:51:04         20,812 B   vmware-vmtoolsd-kali.log
-  2026-12-02 21:50:55         22,907 B   vmware-vmtoolsd-root.log
-  2026-12-02 21:51:05         59,802 B   vmware-vmusr-kali.log
-  2026-12-02 21:51:03         45,312 B   wtmp
-  2026-12-02 21:50:59         25,053 B   Xorg.0.log
-  2026-11-18 04:28:27         25,856 B   Xorg.0.log.old
-
-[System Environment]
-OS Version   : Linux-6.12.13-amd64-x86_64-with-glibc2.43
-Machine Name : kali
-User Name    : root
+[Agent Info]
+Status  : Online and polling
+PID     : 19340
+OS      : Linux-6.12.13-amd64-x86_64-with-glibc2.43
