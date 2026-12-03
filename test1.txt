@@ -1,2 +1,0 @@
-dir
-/root/.local/state/syncthing/__pycache__
