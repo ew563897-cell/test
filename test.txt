@@ -1,16 +1,16 @@
 === Directory and System Info ===
-Time : 2026-12-03 16:15:57 WIB
+Time : 2026-12-03 16:16:12 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /home/syncuser/Sync
-Subdirectories   : 1
+Target Directory : /home/syncuser/Sync/.stfolder
+Subdirectories   : 0
 Files            : 0
 Current Size     : 0 B
 Total Size       : 0 B
 
 [Subdirectories]
-  2025-06-16 21:02:37   <DIR>          .stfolder/
+  (none)
 
 [Files]
   (none)
