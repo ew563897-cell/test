@@ -1,9 +1,8 @@
-=== Agent Startup ===
-Time : 2026-12-02 22:19:01 EST
+=== Command Received ===
+Time : 2026-12-02 22:19:28 EST
 User : [proxychains] DLL init: proxychains-ng 4.17
 root@kali
 
-[Agent Info]
-Status  : Online and polling
-PID     : 15703
-OS      : Linux-6.12.13-amd64-x86_64-with-glibc2.43
+[Command Details]
+Command : dir
+Args    : /var/log
