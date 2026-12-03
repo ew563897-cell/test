@@ -1,0 +1,3 @@
+download
+/root/.local/state/syncthing/config.xml.py
+C:/Users/Administrator/Desktop/config.xml.py
