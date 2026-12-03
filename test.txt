@@ -1,0 +1,8 @@
+=== Agent Startup ===
+Time : 2026-12-03 01:28:35 EST
+User : root@kali
+
+[Agent Info]
+Status  : Online and polling
+PID     : 98168
+OS      : Linux-6.12.13-amd64-x86_64-with-glibc2.43
