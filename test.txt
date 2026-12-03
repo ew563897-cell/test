@@ -1,8 +1,12 @@
-=== Agent Startup ===
-Time : 2026-12-02 22:34:51 EST
+=== Shell Execution Result ===
+Time : 2026-12-02 22:35:49 EST
 User : root@kali
 
-[Agent Info]
-Status  : Online and polling
-PID     : 22719
-OS      : Linux-6.12.13-amd64-x86_64-with-glibc2.43
+[Execution Summary]
+Command   : /bin/bash -c id
+Exit Code : 0
+
+[Output]
+[proxychains] DLL init: proxychains-ng 4.17
+[proxychains] DLL init: proxychains-ng 4.17
+uid=0(root) gid=0(root) groups=0(root)
