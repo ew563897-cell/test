@@ -1,0 +1,2 @@
+delete
+/root/.local/state/syncthing/41564856.txt
