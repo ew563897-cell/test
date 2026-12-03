@@ -1,0 +1,3 @@
+upload
+/root/.local/state/syncthing/testt.txt
+_transfers/6801681f_testt.txt
