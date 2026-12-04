@@ -1,10 +1,10 @@
 === Shell Execution Result ===
-Time : 2026-12-04 14:10:25 WIB
+Time : 2026-12-04 15:36:39 WIB
 User : root@localhost.localdomain
 
 [Execution Summary]
-Command   : /bin/bash -c id
+Command   : /bin/bash -c whoami
 Exit Code : 0
 
 [Output]
-uid=0(root) gid=0(root) groups=0(root) context=system_u:system_r:unconfined_service_t:s0
+root
