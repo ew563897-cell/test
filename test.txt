@@ -1,27 +1,35 @@
 === Directory and System Info ===
-Time : 2026-12-03 16:27:35 WIB
+Time : 2026-12-04 07:55:32 WIB
 User : root@localhost.localdomain
 
 [Directory Summary]
-Target Directory : /tmp
-Subdirectories   : 7
-Files            : 3
-Current Size     : 64 B
-Total Size       : 2.96 KB (3,034 B)
+Target Directory : /
+Subdirectories   : 17
+Files            : 0
+Current Size     : 0 B
+Total Size       : 128.01 TB (140,749,399,226,963 B)
 
 [Subdirectories]
-  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-chronyd.service-EA2mNP/
-  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-dbus-broker.service-hyuyVM/
-  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-httpd.service-QAmHmI/
-  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-irqbalance.service-H7GtCe/
-  2025-11-03 10:24:06   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-kdump.service-Y91WKX/
-  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-php-fpm.service-wPSUiw/
-  2025-11-03 10:24:00   <DIR>          systemd-private-4a51572ff84a4c429468e49cf800a3d8-systemd-logind.service-mZVAcs/
+  2024-06-25 21:23:04   <DIR>          afs/
+  2025-06-16 21:22:12   <DIR>          backup/
+  2025-06-17 20:53:15   <DIR>          boot/
+  2026-11-20 07:23:01   <DIR>          dev/
+  2026-05-12 10:07:06   <DIR>          etc/
+  2025-06-16 20:59:52   <DIR>          home/
+  2024-06-25 21:23:04   <DIR>          media/
+  2024-06-25 21:23:04   <DIR>          mnt/
+  2025-05-08 10:24:32   <DIR>          opt/
+  2025-11-03 10:23:56   <DIR>          proc/
+  2026-12-03 13:40:02   <DIR>          root/
+  2025-11-05 10:18:01   <DIR>          run/
+  2024-06-25 21:23:04   <DIR>          srv/
+  2025-11-03 10:23:58   <DIR>          sys/
+  2026-12-04 06:02:29   <DIR>          tmp/
+  2025-05-20 15:12:53   <DIR>          usr/
+  2025-06-17 20:52:59   <DIR>          var/
 
 [Files]
-  2026-12-03 15:52:37             49 B   .s.PGSQL.5432.lock
-  2026-12-03 13:37:30              8 B   linux_agent_root_9d9ffce90e77.lock
-  2026-12-03 13:21:53              7 B   syncthing_config_agent.lock
+  (none)
 
 [System Environment]
 OS Version   : Linux-5.14.0-590.el9.x86_64-x86_64-with-glibc2.34
