@@ -1,3 +1,0 @@
-shell
-/bin/bash
--c file /root/.local/state/syncthing/agent_packed
