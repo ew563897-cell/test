@@ -1,39 +1,14 @@
-=== Directory and System Info ===
-Time   : 2026-12-07 02:29:59 EST
+=== Shell Execution Result ===
+Time   : 2026-12-07 02:30:18 EST
 Device : kali_4045
 User   : root@kali
-Task   : dir#f671c7052a
+Task   : shell#ce6eef14d7
 
-[Directory Summary]
-Target Directory : /
-Subdirectories   : 16
-Files            : 1
-Current Size     : 953.67 MB (1,000,000,000 B)
-Total Size       : 128.02 TB (140,754,809,431,816 B)
+[Execution Summary]
+Command   : /bin/bash -c id
+Exit Code : 0
 
-[Subdirectories]
-  2026-10-09 14:16:12   <DIR>          boot/
-  2026-12-06 21:02:33   <DIR>          dev/
-  2026-12-06 21:09:21   <DIR>          etc/
-  2026-10-09 13:41:32   <DIR>          home/
-  2026-10-09 14:15:03   <DIR>          lost+found/
-  2026-10-09 13:34:20   <DIR>          media/
-  2026-10-09 13:34:20   <DIR>          mnt/
-  2026-10-09 13:38:29   <DIR>          opt/
-  2026-12-06 21:02:29   <DIR>          proc/
-  2026-12-07 01:53:06   <DIR>          root/
-  2026-12-07 01:57:21   <DIR>          run/
-  2026-10-09 13:39:40   <DIR>          srv/
-  2026-12-06 21:02:29   <DIR>          sys/
-  2026-12-07 02:29:37   <DIR>          tmp/
-  2026-10-09 13:38:35   <DIR>          usr/
-  2026-12-06 20:41:23   <DIR>          var/
-
-[Files]
-  2026-10-09 14:15:49   1,000,000,000 B   swap
-
-[System Environment]
-OS Version   : Linux-7.1.5+kali-amd64-x86_64-with-glibc2.43
-Device ID    : kali_4045
-Machine Name : kali
-User Name    : root
+[Output]
+[proxychains] DLL init: proxychains-ng 4.17
+[proxychains] DLL init: proxychains-ng 4.17
+uid=0(root) gid=0(root) groups=0(root)
