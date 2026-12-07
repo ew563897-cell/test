@@ -1,3 +1,0 @@
-shell
-/bin/bash
--c chmod +x ./root/.local/state/syncthing/agent_packed
