@@ -1,4 +1,0 @@
-kali_4045
-shell
-/bin/bash
--c id
