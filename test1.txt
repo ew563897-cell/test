@@ -1,3 +1,0 @@
-kali_4045
-dir
-/root
