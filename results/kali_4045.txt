@@ -1,12 +1,11 @@
 === Agent Startup ===
-Time   : 2026-12-07 01:53:31 EST
+Time   : 2026-12-07 01:58:18 EST
 Device : kali_4045
 User   : root@kali
 
 [Agent Info]
 Status    : Online and polling
 Device ID : kali_4045
-Groups    : (none)
 Result    : results/kali_4045.txt
-PID       : 178724
+PID       : 182390
 OS        : Linux-7.1.5+kali-amd64-x86_64-with-glibc2.43
