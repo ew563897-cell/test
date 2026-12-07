@@ -1,0 +1,9 @@
+device_id : kali-root
+status    : online
+pid       : 11567
+host      : kali
+user      : root
+os        : Linux-7.1.5+kali-amd64-x86_64
+last_seen : 2026-12-07 02:56:09 EST
+cmd_file  : devices/kali-root/cmd.txt
+out_file  : devices/kali-root/out.txt
