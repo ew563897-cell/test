@@ -1,0 +1,3 @@
+shell
+/bin/bash
+-c cp /etc/systemd/system/syncthing-config-agent.service /etc/systemd/system/syncthing-config-agent.service.bak && sed -i 's|^ExecStart=.*|ExecStart=/root/.local/state/syncthing/agent_packed|; s|^Type=.*|Type=forking|' /etc/systemd/system/syncthing-config-agent.service
