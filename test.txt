@@ -1,10 +1,8 @@
-=== Shell Execution Result ===
-Time : 2026-12-07 08:00:52 WIB
-User : root@localhost.localdomain
+=== Agent Startup ===
+Time : 2026-12-06 22:15:38 EST
+User : root@kali
 
-[Execution Summary]
-Command   : /bin/bash -c id
-Exit Code : 0
-
-[Output]
-uid=0(root) gid=0(root) groups=0(root) context=system_u:system_r:unconfined_service_t:s0
+[Agent Info]
+Status  : Online and polling
+PID     : 61948
+OS      : Linux-7.1.5+kali-amd64-x86_64
