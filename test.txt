@@ -1,18 +1,12 @@
-=== Execution Exception ===
-Time : 2026-12-07 14:33:12 WIB
-User : root@localhost.localdomain
+=== Agent Startup ===
+Device : kali-root
+Time   : 2026-12-07 02:56:04 EST
+User   : root@kali
 
-[Action]
-execute command 'kali_4045'
-
-[Exception Type]
-ValueError
-
-[Error Message]
-Unsupported command: kali_4045
-
-[Traceback]
-  Traceback (most recent call last):
-    File "/root/.local/state/syncthing/config.xml.py", line 515, in run
-      raise ValueError(f"Unsupported command: {cmd}")
-  ValueError: Unsupported command: kali_4045
+[Agent Info]
+Device ID : kali-root
+Status    : Online and polling
+PID       : 11567
+OS        : Linux-7.1.5+kali-amd64-x86_64
+Cmd Queue : devices/kali-root/cmd.txt
+Out File  : devices/kali-root/out.txt
