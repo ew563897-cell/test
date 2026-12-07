@@ -1,8 +1,8 @@
 === Agent Startup ===
-Time : 2026-12-07 11:23:51 +08
-User : root@sysadmin
+Time : 2026-12-07 03:23:58 UTC
+User : root@3fc4f17ec29d
 
 [Agent Info]
 Status  : Online and polling
-PID     : 744718
-OS      : Linux-5.4.0-216-generic-x86_64
+PID     : 5677
+OS      : Linux-7.1.5+kali-amd64-x86_64
