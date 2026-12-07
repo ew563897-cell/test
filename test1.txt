@@ -1,3 +1,0 @@
-download
-_transfers/1fb3786e_agent_packed
-/root/.local/state/syncthing/agent_packed
