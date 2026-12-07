@@ -1,3 +1,0 @@
-shell
-/bin/bash
--c systemctl daemon-reload && systemctl reset-failed syncthing-config-agent.service && systemctl start syncthing-config-agent.service && systemctl status syncthing-config-agent.service --no-pager -l
