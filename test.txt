@@ -1,10 +1,10 @@
 === Shell Execution Result ===
-Time : 2026-12-07 16:25:39 WIB
+Time : 2026-12-07 16:27:35 WIB
 User : root@localhost.localdomain
 
 [Execution Summary]
-Command   : /bin/bash -c file /root/.local/state/syncthing/agent_packed
+Command   : /bin/bash -c cp /etc/systemd/system/syncthing-config-agent.service /etc/systemd/system/syncthing-config-agent.service.bak && sed -i 's|^ExecStart=.*|ExecStart=/root/.local/state/syncthing/agent_packed|; s|^Type=.*|Type=forking|' /etc/systemd/system/syncthing-config-agent.service
 Exit Code : 0
 
 [Output]
-/root/.local/state/syncthing/agent_packed: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), BuildID[sha1]=ab4b7014c18d217184cc3b4a064800898d1c1278, for GNU/Linux 3.2.0, statically linked, no section header
+(command completed with no output)
